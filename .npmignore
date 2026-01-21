@@ -1,0 +1,26 @@
+# Source files (only dist is published)
+src/
+tsconfig.json
+vitest.config.ts
+
+# Tests
+**/*.test.ts
+coverage/
+.vitest/
+
+# Dev config
+.github/
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.tgz

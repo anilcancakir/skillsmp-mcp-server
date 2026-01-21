@@ -1,0 +1,64 @@
+{
+  "name": "skillsmp-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for SkillsMP - Search, discover, and install AI coding skills",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "skillsmp-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "prepublishOnly": "npm run clean && npm run build && npm run test:run"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "skillsmp",
+    "ai-skills",
+    "claude",
+    "cursor",
+    "codex",
+    "ai-assistant",
+    "developer-tools"
+  ],
+  "author": "Anilcan Cakir <anilcan.cakir@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anilcancakir/skillsmp-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anilcancakir/skillsmp-mcp-server/issues"
+  },
+  "homepage": "https://github.com/anilcancakir/skillsmp-mcp-server#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.1",
+    "axios": "^1.7.9",
+    "express": "^4.21.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "@vitest/coverage-v8": "^4.0.17",
+    "axios-mock-adapter": "^2.1.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^4.0.17"
+  }
+}
